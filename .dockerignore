@@ -1,0 +1,11 @@
+.git
+.gitignore
+README.md
+docker-compose.yml
+Dockerfile
+nginx.conf
+.dockerignore
+node_modules/
+vendor/
+storage/*.key
+.env
